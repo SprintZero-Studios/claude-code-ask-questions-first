@@ -9,10 +9,13 @@ The full guide, with a real session and what went wrong in it:
 
 ## Install
 
-In Claude Code:
+In Claude Code, run these two commands one at a time. Pasted together, they don't work.
 
 ```
 /plugin marketplace add SprintZero-Studios/claude-code-ask-questions-first
+```
+
+```
 /plugin install questions-first@claude-code-ask-questions-first
 ```
 
