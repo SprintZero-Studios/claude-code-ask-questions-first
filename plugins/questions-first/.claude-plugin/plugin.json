@@ -1,0 +1,8 @@
+{
+  "name": "questions-first",
+  "version": "1.0.0",
+  "description": "Claude Code checks what it can, asks you the rest one question at a time, and saves your answers in decisions.md.",
+  "author": { "name": "SprintZero Studios" },
+  "repository": "https://github.com/SprintZero-Studios/claude-code-ask-questions-first",
+  "license": "MIT"
+}

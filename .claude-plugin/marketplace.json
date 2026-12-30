@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-ask-questions-first",
+  "owner": { "name": "SprintZero Studios" },
+  "description": "A free skill that makes Claude Code ask you the open questions before it writes code.",
+  "plugins": [
+    {
+      "name": "questions-first",
+      "source": "./plugins/questions-first",
+      "description": "Claude Code checks what it can, asks you the rest one question at a time, and saves your answers in decisions.md."
+    }
+  ]
+}
